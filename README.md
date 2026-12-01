@@ -1,8 +1,10 @@
 <div align="center">
-  <h1>👋 Hi! I'm Slava</h1>
+  <h1>👋 Hi! I'm Slava, you can also call me Dosta</h1>
+  <p><i>C# learner · Arch Linux user btw</i></p>
 </div>
 
-A budding Data Scientist and Machine Learning enthusiast. Currently diving deep into Neural Networks using the Python ecosystem.
+> [!NOTE]
+> 🦊 **My main account is on [GitLab](https://gitlab.com/DostawcaSeksu).** All new projects, issues and merge requests live there. Anything you see on GitHub is just a mirror.
 
 ---
 
@@ -10,17 +12,25 @@ A budding Data Scientist and Machine Learning enthusiast. Currently diving deep 
   <h2>About me</h2>
 </div>
 
-- 🥭 I’m currently learning: **Deep Learning** (Transformers).
-- 🥭 My primary goal is to master both end-to-end ML development.
-- 🥭 Outside of coding, i'm a huge Dota 2 fan. It makes my brain rot, which is fine.
+- 🥭 I'm currently learning **high-performance C# / .NET**.
+- 🥭 I'm also digging into **Ada**.
+- 🥭 I daily-drive **Arch Linux** (yes, I had to say it).
+- 🥭 Before this, I studied **Machine Learning** (PyTorch, NLP). Those projects are in the archive below.
+- 🥭 Outside of coding, I'm a huge **ULTRAKILL** fan. It makes my brain rot, which is fine.
 
-  ---
-  
+---
+
 <div align="center">
   <h2>How to reach me</h2>
 </div>
 
 <p align="center">
+  <a href="mailto:dostawcaseksu@gmail.com">
+    <img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
+  </a>
+  <a href="https://gitlab.com/DostawcaSeksu" target="_blank">
+    <img src="https://img.shields.io/badge/GitLab-FC6D26?style=for-the-badge&logo=gitlab&logoColor=white" alt="GitLab"/>
+  </a>
   <a href="https://t.me/io_phoenix" target="_blank">
     <img src="https://img.shields.io/badge/Telegram-2CA5E0?style=for-the-badge&logo=telegram&logoColor=white" alt="Telegram"/>
   </a>
@@ -36,39 +46,48 @@ A budding Data Scientist and Machine Learning enthusiast. Currently diving deep 
 </div>
 
 <p align="center">
-  <a href="https://www.python.org" target="_blank" rel="noreferrer">
-    <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="python"/>
-  </a>
-  <a href="https://pytorch.org/" target="_blank" rel="noreferrer">
-    <img src="https://img.shields.io/badge/PyTorch-%23EE4C2C.svg?style=for-the-badge&logo=PyTorch&logoColor=white" alt="pytorch"/>
-  </a>
-  <a href="https://scikit-learn.org/" target="_blank" rel="noreferrer">
-    <img src="https://img.shields.io/badge/scikit--learn-%23F7931E.svg?style=for-the-badge&logo=scikit-learn&logoColor=white" alt="scikit_learn"/>
-  </a>
-  <a href="https://pandas.pydata.org/" target="_blank" rel="noreferrer">
-    <img src="https://img.shields.io/badge/pandas-%23150458.svg?style=for-the-badge&logo=pandas&logoColor=white" alt="pandas"/>
-  </a>
-  <a href="https://numpy.org/" target="_blank" rel="noreferrer">
-    <img src="https://img.shields.io/badge/numpy-%23013243.svg?style=for-the-badge&logo=numpy&logoColor=white" alt="numpy"/>
-  </a>
+  <img src="https://img.shields.io/badge/C%23-512BD4?style=for-the-badge&logo=dotnet&logoColor=white" alt="C#"/>
+  <img src="https://img.shields.io/badge/.NET-512BD4?style=for-the-badge&logo=dotnet&logoColor=white" alt=".NET"/>
+  <img src="https://img.shields.io/badge/Ada-02F88C?style=for-the-badge&logo=ada&logoColor=black" alt="Ada"/>
+  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python"/>
+  <img src="https://img.shields.io/badge/Arch_Linux-1793D1?style=for-the-badge&logo=archlinux&logoColor=white" alt="Arch Linux"/>
+  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git"/>
+  <img src="https://img.shields.io/badge/GitLab-FC6D26?style=for-the-badge&logo=gitlab&logoColor=white" alt="GitLab"/>
+</p>
+
+<div align="center">
+  <h3>Creative tools</h3>
+</div>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Blender-F5792A?style=for-the-badge&logo=blender&logoColor=white" alt="Blender"/>
+  <img src="https://img.shields.io/badge/Krita-3BABFF?style=for-the-badge&logo=krita&logoColor=white" alt="Krita"/>
+  <img src="https://img.shields.io/badge/Bitwig-FF5A00?style=for-the-badge" alt="Bitwig"/>
 </p>
 
 ---
 
 <div align="center">
-  <h2>My projects</h2>
+  <h2>What I'm working on</h2>
 </div>
 
-This is a collection of projects I've developed during my learning journey. Each project is a complete study or model demonstrating the application of specific technologies.
-
-| Project Name | Brief Description | Key Technologies |
+| Project | Description | Status |
 | :--- | :--- | :--- |
-| <a href="https://github.com/DostawcaSeksu/pre_dota">**Dota 2 Win Predictor**</a> | An end-to-end ML project to predict the winner of a Dota 2 match based on in-game stats. Covers the entire Data Science pipeline, from feature engineering to model comparison. | `Pandas`, `Scikit-learn`, `Matplotlib`, `Seaborn` |
-| <a href="https://github.com/DostawcaSeksu/word2vec">**Word2Vec**</a> | An exploration of word embeddings. Trained a Word2Vec model on a text corpus to find semantic similarities between words and solve vector analogies. | `Gensim`, `NLTK`, `Pandas`, `Python` |
-| <a href="https://github.com/DostawcaSeksu/text-classification-rnn">**RNN for Sentiment Analysis**</a> | Building a Recurrent Neural Network (RNN/LSTM) with PyTorch to classify text sentiment (e.g., positive/negative/neutral chat messages) and i also included word2vec and SentencePiece technologies to improve model performance. | `PyTorch`, `pandas`, `NLTK`, `NLP`, `SentencePiece` |
+| **RnBCE** | A C# physics engine for simulating missiles, radars, etc. Written fully by hand, as a way to learn C# on something I actually care about. ASP.NET integration is planned. | 🛠️ In progress |
+| **Maurice** | Fast face & hand camera tracking, mainly for VRChat. Use your phone as both the camera and the compute unit. Code and research done with Claude AI. | 🕛 To be announced |
 
 ---
 
-<p align="center">
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=DostawcaSeksu&layout=compact&langs_count=7&bg_color=0d1117&title_color=ffffff&text_color=c9d1d9&icon_color=ff8f32"/>
-</p>
+<details>
+<summary><b>📦 ML archive (my previous learning path)</b></summary>
+<br>
+
+These are projects from when I was learning Machine Learning. Each one is a complete study of a specific technology.
+
+| Project Name | Brief Description | Key Technologies |
+| :--- | :--- | :--- |
+| <a href="https://github.com/DostawcaSeksu/pre_dota">**Dota 2 Win Predictor**</a> | An end-to-end ML project that predicts the winner of a Dota 2 match from in-game stats. Covers the full Data Science pipeline, from feature engineering to model comparison. | `Pandas`, `Scikit-learn`, `Matplotlib`, `Seaborn` |
+| <a href="https://github.com/DostawcaSeksu/word2vec">**Word2Vec**</a> | An exploration of word embeddings. Trained a Word2Vec model on a text corpus to find semantic similarities between words and solve vector analogies. | `Gensim`, `NLTK`, `Pandas`, `Python` |
+| <a href="https://github.com/DostawcaSeksu/text-classification-rnn">**RNN for Sentiment Analysis**</a> | A Recurrent Neural Network (RNN/LSTM) in PyTorch that classifies text sentiment (positive/negative/neutral chat messages). Uses Word2Vec and SentencePiece to improve model performance. | `PyTorch`, `Pandas`, `NLTK`, `SentencePiece` |
+
+</details>
