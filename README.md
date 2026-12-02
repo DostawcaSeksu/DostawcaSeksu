@@ -21,6 +21,17 @@
 ---
 
 <div align="center">
+  <h2>What I'm working on</h2>
+</div>
+
+| Project | Description | Status |
+| :--- | :--- | :--- |
+| **RnBCE** | A C# physics engine for simulating missiles, radars, etc. Written fully by hand, as a way to learn C# on something I actually care about. ASP.NET integration is planned. | 🛠️ In progress |
+| **Maurice** | Fast face & hand camera tracking, mainly for VRChat. Use your phone as both the camera and the compute unit. Code and research done with Claude AI. | 🕛 To be announced |
+
+---
+
+<div align="center">
   <h2>How to reach me</h2>
 </div>
 
@@ -37,6 +48,9 @@
   <a href="https://www.linkedin.com/in/parenyuk-vyacheslav-58140334b/" target="_blank">
     <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
   </a>
+    <a href="https://discord.com/users/493088468545568788" target="_blank">
+    <img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="alt="Discord""/>
+  </a>
 </p>
 
 ---
@@ -46,13 +60,12 @@
 </div>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/C%23-512BD4?style=for-the-badge&logo=dotnet&logoColor=white" alt="C#"/>
-  <img src="https://img.shields.io/badge/.NET-512BD4?style=for-the-badge&logo=dotnet&logoColor=white" alt=".NET"/>
-  <img src="https://img.shields.io/badge/Ada-02F88C?style=for-the-badge&logo=ada&logoColor=black" alt="Ada"/>
-  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python"/>
-  <img src="https://img.shields.io/badge/Arch_Linux-1793D1?style=for-the-badge&logo=archlinux&logoColor=white" alt="Arch Linux"/>
   <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git"/>
   <img src="https://img.shields.io/badge/GitLab-FC6D26?style=for-the-badge&logo=gitlab&logoColor=white" alt="GitLab"/>
+  <img src="https://img.shields.io/badge/Ada-02F88C?style=for-the-badge&logo=ada&logoColor=black" alt="Ada"/>
+  <img src="https://img.shields.io/badge/Arch_Linux-1793D1?style=for-the-badge&logo=archlinux&logoColor=white" alt="Arch Linux"/>
+  <img src="https://img.shields.io/badge/C%23-512BD4?style=for-the-badge&logo=dotnet&logoColor=white" alt="C#"/>
+  <img src="https://img.shields.io/badge/.NET-512BD4?style=for-the-badge&logo=dotnet&logoColor=white" alt=".NET"/>
 </p>
 
 <div align="center">
@@ -60,21 +73,10 @@
 </div>
 
 <p align="center">
+  <img src="https://img.shields.io/badge/Bitwig-FF5A00?style=for-the-badge" alt="Bitwig"/>
   <img src="https://img.shields.io/badge/Blender-F5792A?style=for-the-badge&logo=blender&logoColor=white" alt="Blender"/>
   <img src="https://img.shields.io/badge/Krita-3BABFF?style=for-the-badge&logo=krita&logoColor=white" alt="Krita"/>
-  <img src="https://img.shields.io/badge/Bitwig-FF5A00?style=for-the-badge" alt="Bitwig"/>
 </p>
-
----
-
-<div align="center">
-  <h2>What I'm working on</h2>
-</div>
-
-| Project | Description | Status |
-| :--- | :--- | :--- |
-| **RnBCE** | A C# physics engine for simulating missiles, radars, etc. Written fully by hand, as a way to learn C# on something I actually care about. ASP.NET integration is planned. | 🛠️ In progress |
-| **Maurice** | Fast face & hand camera tracking, mainly for VRChat. Use your phone as both the camera and the compute unit. Code and research done with Claude AI. | 🕛 To be announced |
 
 ---
 
